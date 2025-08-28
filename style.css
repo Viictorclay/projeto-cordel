@@ -28,7 +28,7 @@ header > h1 {
     padding-top: 45px;
     font-variant: small-caps;
     font-family: var(--fonte2);
-    font-size: 6vw;
+    font-size: 7vw;
 }
 
 header > p {
@@ -52,7 +52,7 @@ main > section {
     line-height: 2em;
     padding-left: 30px;
     font-family: var(--fonte3);
-    font-size: 1.8vw;
+    font-size: 3vw;
 }
 main > section > p {
     padding-bottom: 2em;
@@ -98,9 +98,9 @@ footer {
     background-color: black;
     color: white;
     text-align: center;
-    padding: 5px;
+    padding: 10px;
 }
 
 footer > p {
-    font-size: 10px;
+    font-size: 12px;
 }
